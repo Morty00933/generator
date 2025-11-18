@@ -1,0 +1,21 @@
+# не тащим в образ кэш HF и прочий мусор
+.cache
+.cache/
+.cache/**
+
+__pycache__/
+*.pyc
+
+# артефакты генерации
+outputs_teacher
+outputs_student
+
+# локальные данные и модели будем монтировать, а не запекать
+data
+models
+
+# IDE/системные штуки
+.vscode
+.idea
+*.log
+.DS_Store

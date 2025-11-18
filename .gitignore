@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+wandb/
+tensorboard/
+
+# Build / cache
+build/
+dist/
+*.egg-info/
+.cache/
+.huggingface/
+
+# Checkpoints / models
+models/
+models_consistency/
+models_backup/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Generated images
+outputs/
+outputs_teacher/
+outputs_student/
+outputs_student_tiny/
+samples/
+samples_consistency/
+student_multistep_*/
+teacher_multistep_*/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Training datasets
+data/
+datasets/
+
+# Docker
+docker_logs/
+*.pid
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.swp
